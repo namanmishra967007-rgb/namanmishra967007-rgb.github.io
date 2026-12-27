@@ -57,7 +57,15 @@ footer { text-align:center; color:#9aa0d0; margin-top:24px; font-size:14px; }
 
 <section id="weather"><h2>🌦️ Weather</h2>
 <p>Aaj ka mausam dekhne ke liye neeche dabao, apne sheher ka naam likh kar search karo.</p>
-<a class="btn" href="https://www.google.com/search?q=weather+today">Aaj ka weather dekho</a>
+<p id='wbox'>Mausam load ho raha hai...</p><script>
+navigator.geolocation.getCurrentPosition(function(pos){
+ fetch('https://api.open-meteo.com/v1/forecast?latitude='+pos.coords.latitude+'&longitude='+pos.coords.longitude+'&current=temperature_2m,relative_humidity_2m,weather_code,wind_speed_10m')
+ .then(function(r){return r.json()}).then(function(d){
+  var c=d.current;
+  document.getElementById('wbox').innerHTML='🌡️ Temperature: '+c.temperature_2m+'°C<br>💧 Humidity: '+c.relative_humidity_2m+'%<br>💨 Hawa: '+c.wind_speed_10m+' km/h';
+ });
+},function(){document.getElementById('wbox').textContent='Location allow karo, mausam yahi dikhega.'});
+</script>
 </section>
 
 <section id="links"><h2>🔗 Saare links</h2>
