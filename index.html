@@ -68,18 +68,6 @@ footer { text-align:center; color:#9aa0d0; margin-top:24px; font-size:14px; }
 </ul>
 </section>
 
-<section id="games"><h2>🎮 Games khelo</h2>
-<p>Yahi website par chhota game khelo — number guess karo!</p>
-<p>1 se 100 ke beech number socha hai. Guess likho:</p>
-<input id="g" type="number" style="padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:rgba(0,0,0,.25);color:#fff">
-<button onclick="guess()">Guess karo</button>
-<p id="gr" style="margin-top:10px;color:#8be9fd"></p>
-<script>var secret=Math.floor(Math.random()*100)+1,tries=0;
-function guess(){var v=parseInt(document.getElementById('g').value);tries++;
-if(v===secret){document.getElementById('gr').textContent='🎉 Sahi! '+tries+' try me jeet gaye. Naya number soch liya hai.';secret=Math.floor(Math.random()*100)+1;tries=0;}
-else if(v<secret){document.getElementById('gr').textContent='⬆️ Bada number socho';}
-else{document.getElementById('gr').textContent='⬇️ Chhota number socho';}}</script>
-</section>
 
 <section id="comment"><h2>💬 Comment karo</h2>
 <p>Batao kya add karein, kaunsi video acchi lagi, ya koi naya idea do.</p>
