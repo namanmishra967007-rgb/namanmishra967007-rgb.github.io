@@ -52,7 +52,16 @@ footer { text-align:center; color:#9aa0d0; margin-top:24px; font-size:14px; }
 </section>
 
 <section id="news"><h2>📰 Aaj ki khabar — 29 December 2026</h2>
-<p>Aaj Naman ki website me naye section jude: YouTube, Instagram, News, Weather, Links aur Comment. Roz naye Shorts Dimaag Ghumao Shorts aur @roz.ek.fact_0 par aayenge.</p>
+<div id='newsbox'>News load ho rahi hai...</div><script>
+fetch('https://api.rss2json.com/v1/api.json?rss_url='+encodeURIComponent('https://news.google.com/rss/search?q=India+social+media&hl=en-IN&gl=IN&ceid=IN:en'))
+.then(function(r){return r.json()}).then(function(d){
+ var h='';
+ d.items.slice(0,10).forEach(function(it){
+  h+='<p><a style="color:#8be9fd" href="'+it.link+'" target="_blank">'+it.title+'</a><br><small>'+new Date(it.pubDate).toLocaleDateString('en-IN')+'</small></p>';
+ });
+ document.getElementById('newsbox').innerHTML=h||'Aaj news nahi mili.';
+}).catch(function(){document.getElementById('newsbox').textContent='News load nahi hui.'});
+</script>
 </section>
 
 <section id="weather"><h2>🌦️ Weather</h2>
