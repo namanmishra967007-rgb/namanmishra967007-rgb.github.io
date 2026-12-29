@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="hi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>System Control App Download</title>
+<style>
+body{margin:0;font-family:Segoe UI,Arial,sans-serif;background:#090B16;color:#F5F6FF;text-align:center;padding:30px 16px}
+.card{background:#171B2C;border-radius:20px;padding:28px;max-width:520px;margin:auto;box-shadow:0 0 40px #875BFF55}
+h1{color:#875BFF} .sub{color:#24B8FF}
+a.btn{display:inline-block;background:linear-gradient(90deg,#875BFF,#24B8FF);color:white;text-decoration:none;padding:16px 30px;border-radius:14px;font-size:19px;font-weight:bold;margin:18px 0}
+ul{text-align:left;line-height:1.9}.small{color:#aaa;font-size:14px}
+</style></head><body>
+<div class="card">
+<h1>System Control</h1>
+<p class="sub">NEXORA - 29+ tools ek hi app me</p>
+<p>Calculator, EMI, GST, notes, to-do, expense tracker, photo vault, AI assistant aur bahut kuch. App khud naya update maangti hai, size ke saath.</p>
+<a class="btn" href="SystemControl.apk">App Download Karo</a>
+<ul>
+<li>Android phone ke liye hai</li>
+<li>Install karte time unknown app allow karna hoga</li>
+<li>Size bahut chhota hai, 1 MB se bhi kam</li>
+<li>Bina internet ke bhi zyada tools chalte hai</li>
+</ul>
+<p class="small">Version: <span id="v">...</span></p>
+</div>
+<script>
+fetch('app_version.json?t='+Date.now()).then(r=>r.json()).then(d=>{
+document.getElementById('v').textContent=d.versionName+' - '+d.sizeMB+' MB';
+}).catch(()=>{document.getElementById('v').textContent='jald aa raha hai';});
+</script>
+</body></html>
