@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "11.0",
+  "versionCode": 12,
+  "versionName": "12.0",
   "apkUrl": "https://namanmishra967007-rgb.github.io/SystemControl.apk",
   "sizeMB": 0.11,
-  "notes": "Naya Website Control section: jo bolo/likho website me badal jayega — announcement, rang, update. Laptop par website_poller.py chalna chahiye."
+  "notes": "Naya Feed (roz ki khabar), Ideas cards, Mere Goals aur Report an Issue section. Report server par bhejne ke liye Supabase me report_issue_setup.sql ek baar chalana hoga."
 }
