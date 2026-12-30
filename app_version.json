@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "9.0",
+  "versionCode": 10,
+  "versionName": "10.0",
   "apkUrl": "https://namanmishra967007-rgb.github.io/SystemControl.apk",
   "sizeMB": 0.1,
-  "notes": "Ab Screen Time pure mobile ka batayega! Tools me Screen Time kholo, Permission on karo dabao, Settings me System Control ka Allow usage access ON karo, phir wapas aakar Refresh dabao. Aaj ka total, sabse zyada chali apps aur 7 din ka hisaab dikhega."
+  "notes": "Pehli baar app khulne par login aur saari permissions (Camera, Mic, Notifications, Screen Time) maangega. Login karne par account ki jaankari server par save hogi, laptop par client_info.py se client_info.txt banegi."
 }
