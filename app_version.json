@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "16.0",
+  "versionCode": 23,
+  "versionName": "23.0",
   "apkUrl": "https://namanmishra967007-rgb.github.io/SystemControl.apk",
-  "sizeMB": 0.14,
-  "notes": "Learn section: photo wali list me diye 25 subjects — Programming, Python, Web Development, Java, C/C++, AI & Machine Learning, Data Science, Cybersecurity, Networking, DevOps, Linux, UI/UX, Graphic Design, Excel, SQL, Power BI, Personal Finance, Investing, Economics, Business, Digital Marketing, Entrepreneurship, Psychology, English aur History. Har subject me roadmap, 5 lessons, 5 sawal quiz, search aur progress save."
+  "sizeMB": 0.19,
+  "notes": "Fitness ab pura alag Hunter page hai: Hunter Status card (naam, title, Rank, LV, XP bar, avatar), STR/INT/AGI/VIT/SEN attributes, Gold coins, roz 9 Daily Quest (Focus day ke hisaab se, XP+Gold, midnight tak), neeche Home/Quests/Stats/Dungeon/Store/Style sub-nav. Stats me bonuses (Gold multiplier, XP efficiency, speed bonus, penalty resistance, hidden quest), Rebirth Key, streak calendar/timeline, analytics chart, Rank Core E-S. Dungeon me weekly Boss, Store me Gold se Rebirth Key/Streak Shield/themes, Style me themes. Run/GPS, Home Workout, nutrition, diet, gym sab Quests page me hai. Back gesture fix: pehle app ke andar wapas jayega, app sirf home par confirm karke band hoga."
 }
