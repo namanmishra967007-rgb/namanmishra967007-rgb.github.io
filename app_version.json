@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "23.0",
+  "versionCode": 24,
+  "versionName": "24.0",
   "apkUrl": "https://namanmishra967007-rgb.github.io/SystemControl.apk",
-  "sizeMB": 0.19,
-  "notes": "Fitness ab pura alag Hunter page hai: Hunter Status card (naam, title, Rank, LV, XP bar, avatar), STR/INT/AGI/VIT/SEN attributes, Gold coins, roz 9 Daily Quest (Focus day ke hisaab se, XP+Gold, midnight tak), neeche Home/Quests/Stats/Dungeon/Store/Style sub-nav. Stats me bonuses (Gold multiplier, XP efficiency, speed bonus, penalty resistance, hidden quest), Rebirth Key, streak calendar/timeline, analytics chart, Rank Core E-S. Dungeon me weekly Boss, Store me Gold se Rebirth Key/Streak Shield/themes, Style me themes. Run/GPS, Home Workout, nutrition, diet, gym sab Quests page me hai. Back gesture fix: pehle app ke andar wapas jayega, app sirf home par confirm karke band hoga."
+  "sizeMB": 0.2,
+  "notes": "Reels tab aa gaya neeche: full-screen vertical reels feed, upar-neeche swipe/snap, categories Trending/Anime/Comedy/Facts/Gaming/Fitness, 18 original animated reels scene-text ke saath, like, double-tap heart, comment (phone par save), share, save, follow, mute/awaaz, progress bar. Search se reel dhundo, apna video bhi preview laga sakte ho. Instagram/YouTube ke asli trending reels unhi ke app/browser me khulenge button se — app ke andar copy nahi hota, ye sach saaf likha hai."
 }
